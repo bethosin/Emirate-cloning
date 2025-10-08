@@ -1,0 +1,510 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.container{
+    background-color: #f6f6f6;
+    background-size: cover;
+    height: 100vh;
+}
+
+.logo{
+    background-color:#d41d28;
+    background-size: cover;
+    width: 15%;
+
+}
+.logo img{
+    width: 100%;
+align-content: center;
+padding: 5px 5px;
+}
+.logo-img{
+margin: auto;
+width: 85%;
+}
+header{
+    background-color: #333;  
+}
+
+.hero-head h1{
+    font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 50px;
+font-weight: 600;
+color: rgb(51, 51, 51);
+}
+.hero-head p{
+    font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 20px;
+font-weight: 400;
+color: rgb(51, 51, 51);
+margin-top: 20px;
+}
+.hero-head{
+    text-align: center;
+    margin: auto;
+    width: 40%;
+    margin-top: 70px;
+}
+
+.form-all{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 85%;
+    align-items: center;
+
+}
+
+.log-in{
+    background-color: white;
+    background-size: cover;
+    margin: auto;
+    width: 80%;
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+.email input, .password input{
+width: 80%;
+height: 50px;
+}
+
+.password{
+    margin-top: 50px;
+}
+
+.form-side{
+    width: 50%;
+}
+
+.form-join{
+    width: 50%;
+}
+
+.email p a{
+    color: #d41d28;
+margin-left: 139px;
+font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 400;
+}
+.password p a{
+    color: #d41d28;
+margin-left: 220px;
+font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 400;
+}
+
+.log-in h3{
+font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 20px;
+font-weight: 700;
+color: rgb(51, 51, 51);
+margin: 40px 0;
+padding: 0 80px;
+}
+
+.form-join h3{
+    font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 20px;
+font-weight: 700;
+color: rgb(51, 51, 51);
+margin: auto;
+width: 65%;
+
+}
+
+.form-join p{
+    font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 14px;
+font-weight: 300;
+color: rgb(51, 51, 51);
+width: 65%;
+margin: auto;
+margin-top: 20px;
+}
+
+.check label{
+    font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 14px;
+color: rgb(51, 51, 51);
+}
+.check{
+    margin-top: 20px;
+}
+
+.login-btn button{
+    width: 80%;
+    font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 14px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(255, 255, 255);
+background-color: #d41d28;
+border: none;
+margin: 30px 0;
+border-radius: 5px;
+}
+.join-btn button{
+    width: 85%;
+    font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 14px;
+font-weight: 700;
+line-height: 40px;
+color: black;
+background-color:white;
+border: 1px solid black;
+margin: 30px 0;
+}
+.join-btn{
+    margin: auto;
+    width: 65%;
+    margin-top: 20px;
+}
+
+footer {
+  background-color: #333;
+}
+
+.footer-all {
+  margin: auto;
+  width: 85%;
+}
+
+.footer-one {
+  display: flex;
+  justify-content: space-between;
+}
+
+.access {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-one h3,
+.footer-two h3 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-one p a,
+.footer-two p a {
+  text-decoration: none;
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(169, 169, 169);
+  margin-top: 20px;
+}
+
+.footer-one p a:hover,
+.footer-two p a:hover {
+  text-decoration: underline;
+}
+
+.footer-one p{
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgb(169, 169, 169);
+  margin: 5px 0;
+}
+.footer-two p{
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 12px;
+color: rgb(255, 255, 255);
+}
+.footer-all hr {
+  background-color: #f0eeee;
+  margin: 30px 0;
+}
+.footer-one a {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(169, 169, 169);
+}
+.footer-form {
+  margin: 20px 0;
+  outline: none;
+  display: flex;
+  gap: 30px;
+}
+
+.footer-form input {
+  height: 35px;
+  width: 60%;
+}
+
+.footer-form button {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  background-color: #333;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.footer-form button:hover{
+  background-color: white;
+  color: #333;
+}
+
+.footer-img {
+  width: 100%;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.block {
+  display: block;
+  margin-top: 5px;
+}
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+.social-icon {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+.social-icon:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+@media only screen and (max-width: 1024px) {
+    * {
+        overflow-x: hidden;
+    }
+    
+    .container {
+        height: auto;
+    }
+    
+    .logo {
+        width: 25%;
+    }
+    
+    .hero-head {
+        width: 60%;
+        margin-top: 50px;
+    }
+    
+    .hero-head h1 {
+        font-size: 40px;
+    }
+    
+    .hero-head p {
+        font-size: 18px;
+    }
+    
+    .form-all {
+        flex-direction: column;
+        width: 90%;
+    }
+    
+    .form-side, .form-join {
+        width: 100%;
+    }
+    
+    .log-in {
+        width: 90%;
+        margin-top: 50px;
+        margin-bottom: 40px;
+    }
+    
+    .log-in h3 {
+        padding: 0 40px;
+    }
+    
+    .email p a {
+        margin-left: 100px;
+    }
+    
+    .password p a {
+        margin-left: 180px;
+    }
+    
+    .form-join h3, 
+    .form-join p {
+        width: 80%;
+    }
+    
+    .join-btn {
+        width: 80%;
+        margin-bottom: 40px;
+    }
+    
+    .footer-all {
+        width: 90%;
+    }
+    
+    .footer-one {
+        flex-direction: column;
+    }
+    
+    .access {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .footer-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .footer-form input {
+        width: 100%;
+    }
+    
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .social-container {
+        justify-content: center;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .logo {
+        width: 35%;
+    }
+    
+    .hero-head {
+        width: 80%;
+        margin-top: 40px;
+    }
+    
+    .hero-head h1 {
+        font-size: 32px;
+    }
+    
+    .hero-head p {
+        font-size: 16px;
+    }
+    
+    .log-in h3 {
+        padding: 0 20px;
+        font-size: 18px;
+    }
+    
+    .form-join h3 {
+        font-size: 18px;
+    }
+    
+    .email p a {
+        margin-left: 60px;
+    }
+    
+    .password p a {
+        margin-left: 140px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .logo {
+        width: 50%;
+    }
+    
+    .hero-head {
+        width: 90%;
+        margin-top: 30px;
+    }
+    
+    .hero-head h1 {
+        font-size: 28px;
+    }
+    
+    .email p a {
+        margin-left: 30px;
+    }
+    
+    .password p a {
+        margin-left: 110px;
+    }
+    
+    .log-in h3 {
+        padding: 0 10px;
+        font-size: 16px;
+        margin: 20px 0;
+    }
+    
+    .form-join h3 {
+        font-size: 16px;
+    }
+    
+    .footer-one h3, 
+    .footer-two h3 {
+        font-size: 16px;
+    }
+    
+    .footer-one p a, 
+    .footer-two p a,
+    .footer-one p {
+        font-size: 12px;
+    }
+    
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+}
+
+@media only screen and (max-width: 320px) {
+    .hero-head h1 {
+        font-size: 24px;
+    }
+    
+    .hero-head p {
+        font-size: 14px;
+    }
+    
+    .email p a, 
+    .password p a {
+        font-size: 12px;
+    }
+    
+    .email p a {
+        margin-left: 20px;
+    }
+    
+    .password p a {
+        margin-left: 90px;
+    }
+}

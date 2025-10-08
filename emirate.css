@@ -1,0 +1,976 @@
+* {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.container{
+  background-color: #f6f6f6;
+}
+
+header {
+  background-color: #fef8d5;
+  background-size: cover;
+  padding: 20px 0;
+}
+
+.red {
+  color: #d71921;
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(215, 25, 33);
+}
+.header-text {
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  width: 85%;
+}
+.header-text p a {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: rgb(51, 51, 51);
+}
+.navlinks {
+  background-color: #333333;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  width: 85%;
+}
+.logo {
+  position: absolute;
+  bottom: 465px;
+  margin-left: 100px;
+}
+.nav {
+  display: flex;
+  margin-left: 150px;
+}
+
+nav ul,
+.nav2 ul {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+}
+nav li a,
+.nav2 li a {
+  text-decoration: none;
+  color: white;
+}
+
+.hero-section {
+  background-image: url(./emirateasset/emirates-premium-economy-seat-w1920x480.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  width: 80%;
+  /* gap:60px; */
+}
+
+.textside {
+  width: 60%;
+  padding: 150px 0;
+  padding-bottom: 80px;
+}
+
+.textside h2 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+
+  color: white;
+  font-style: italic;
+}
+
+.textside h1 {
+  font-family: Heroic-Medium, "Arial Narrow Bold", "Franklin Gothic Medium",
+    "Franklin Gothic", "Arial Narrow", HelveticaNeue, Helvetica, arial,
+    sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  color: white;
+  font-style: italic;
+}
+
+.textside h3 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  font-style: italic;
+  margin-left: 190px;
+}
+
+.textside button {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  background-color: #d71921;
+  padding: 10px 30px;
+  border: none;
+  margin-left: 385px;
+  margin-top: 20px;
+}
+
+.imageside {
+  width: 40%;
+  padding-top: 30px;
+}
+
+.imageside img {
+  width: 40%;
+  margin-left: 200px;
+}
+
+.content {
+  background-color: white;
+padding: 20px;
+  margin: auto;
+  width: 85%;
+  margin-top: 20px;
+  position: relative;
+  bottom: 80px;
+  box-shadow: 1px 1px 1px 1px grey;
+}
+
+.flight {
+  display: flex;
+gap: 0;
+margin-top: -20px;
+margin-left: -20px;
+}
+.search{
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 15px 80px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.search:hover{
+  background-color: #f9f9f9;
+  border-bottom: 4px solid #d71921;
+  color: black !important;
+}
+
+
+.all-content {
+  margin-top: -30px;
+}
+
+
+
+.search p {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 200;
+  color: #666;
+}
+
+table {
+  width: 20%;
+  border: 1px solid gray;
+  text-align: center;
+  margin-top: 20px;
+  height: 30px;
+  border-collapse: collapse;
+  border-radius: 5px;
+}
+.table-flight {
+  background-color: #f0f0f0;
+}
+table td {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+  line-height: 22px;
+  color: rgb(51, 51, 51);
+}
+.flight-form input {
+  width: 409px;
+  height: 60px;
+  margin-top: 20px;
+  outline: none;
+}
+
+.advanced a {
+  display: flex;
+  justify-content: end;
+  color: #d71921;
+}
+.flight-form button {
+  display: inline;
+  background-color: #d71921;
+  padding: 0 70px;
+  border: none;
+  justify-content: end;
+  margin-left: 20px;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 60px;
+  color: rgb(255, 255, 255);
+}
+.flight-form input:hover{
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  border: 1px solid;
+}
+
+.arrive {
+  margin-left: 20px;
+}
+.flight-info {
+  margin: auto;
+  width: 85%;
+}
+.info {
+display: flex;
+
+background-color: white;
+
+
+}
+.hotel{
+  border: 1px solid #ddd;
+  padding: 25px 30px;
+}
+
+.hotel i{
+ color: #666;
+ font-size: 25px;
+}
+.hotel:hover{
+  border-bottom: 4px solid #d71921;
+  color: #000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.hotel a {
+  font-family: "Times New Roman";
+  font-size: 16px;
+  font-weight: 400;
+  color: grey;
+}
+
+.dest-head {
+  display: flex;
+  justify-content: end;
+  margin: auto;
+  width: 85%;
+  gap: 200px;
+  margin-top: 50px;
+  align-items: center;
+}
+
+.lagos p {
+  text-align: center;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 24px;
+  color: rgb(51, 51, 51);
+}
+
+.best img {
+  width: 65%;
+}
+
+.dest-grid {
+  display: grid;
+  gap: 50px;
+  grid-template-columns: 1fr 1fr 1fr; 
+  grid-template-rows: 1fr 1fr; 
+  /* height: 100vh; */
+  padding: 20px;
+  margin: auto;
+  width: 85%;
+}
+
+.shenzen img {
+  width: 100%;
+  border-radius: 5px 5px 0 0;
+}
+
+.shenzen {
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.shenzen-text {
+  background-color: white;
+  text-align: center;
+  padding: 43px 0;
+  border-radius: 0 0 5px 5px;
+  margin-top: -10px;
+}
+
+.shenzen-text h4 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(51, 51, 51);
+  margin-top: 10px;
+}
+
+.shenzen-text h3 {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: rgb(51, 51, 51);
+}
+
+.shenzen-text p {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 200;
+  color: rgb(51, 51, 51);
+  margin: 10px 0;
+}
+
+.shenzen-text h6 {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgb(102, 102, 102);
+  letter-spacing: 3px;
+}
+
+.shenzen:hover {
+  box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.fares {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.explore a {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgb(51, 51, 51);
+}
+
+.fares-btn button {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(51, 51, 51);
+  padding: 12px 50px;
+  background-color: white;
+  border: 1px solid #333333;
+}
+
+.fares-btn a {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: rgb(51, 51, 51);
+  margin-top: 30px;
+  text-decoration: none;
+}
+
+.student-fares {
+  background-image: url(./emirateasset/group-of-international-students-sitting-outdoors-and-studying-pb-w1920x480.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 20px 0;
+  margin: 40px 0 0 0;
+}
+
+.student {
+  text-align: center;
+}
+
+.student h5 {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: rgb(37, 37, 37);
+  margin-top: 20px;
+}
+
+.student h2 {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: white;
+}
+
+.student p {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+  margin-top: 10px;
+}
+
+.student hr {
+  margin: auto;
+  width: 6%;
+  background-color: #d71921;
+  background-size: cover;
+  height: 3px;
+  border: none;
+  margin-top: 20px;
+}
+
+.stu-btn {
+  margin-top: 150px;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: rgb(51, 51, 51);
+  padding: 10px 25px;
+  background-color: white;
+  border: 1px solid #c5c1c1;
+}
+
+.text-head {
+  text-align: center;
+}
+
+.text-head h6 {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: rgb(102, 102, 102);
+  letter-spacing: 4px;
+  padding-top: 80px;
+}
+
+.text-head h2 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  margin: 30px 0;
+  color: rgb(51, 51, 51);
+}
+
+.text-head p {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgb(102, 102, 102);
+}
+
+.business-grid {
+  background-image: url(./emirateasset/seafood-meal-first-class-black-and-white-d1920x1159.jpg);
+  background-size: cover;
+}
+
+.text {
+  display: grid;
+  height: 800px;
+  justify-content: center;
+  align-content: center;
+  grid-template-columns: repeat(4, 250px);
+  grid-template-rows: repeat(2, 250px);
+  gap: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+.helv {
+  letter-spacing: 4px;
+  text-align: center;
+  margin-top: 30px;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  color: rgb(102, 102, 102);
+  text-transform: uppercase;
+}
+
+.create {
+  font-size: 40px;
+  margin-left: 50px;
+  text-align: start !important;
+  margin-top: 30px;
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-weight: 700;
+  line-height: 57.5px;
+  color: rgb(51, 51, 51);
+}
+.emir {
+  color: #333;
+  text-align: center !important;
+  margin-top: 30px;
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: rgb(51, 51, 51);
+}
+
+.hr {
+  margin: auto;
+  width: 15%;
+  background-color: #d71921;
+  background-size: cover;
+  height: 3px;
+  border: none;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.hr-1 {
+  margin-left: 50px;
+  margin-top: 10px;
+}
+
+.learn {
+  color: #666;
+  font-family: Helvetica;
+  font-size: 12px;
+  text-align: center;
+}
+
+.more {
+  margin-left: -360px;
+  margin-top: 20px;
+}
+
+.dubai {
+  margin-left: 50px !important   ;
+  text-align: left !important;
+}
+.class2 {
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+.class2:hover {
+  box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.child-l {
+  background: url(https://c.ekstatic.net/ecl/destinations/middle-east/united-arab-emirates/dubai-downtown-skyline-at-sunset-d800x600.jpg?h=7vZ6mr2XU87yHyZCOdmZhw);
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  object-fit: fill;
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.child-m {
+  background: url(https://c.ekstatic.net/ecl/food/first-class-dessert-w800x600.jpg?h=Wxf9CC7WhFAck7s5_QF1oA);
+  background-size: cover;
+}
+
+.child-n {
+  background: url(https://c.ekstatic.net/ecl/food/business-class-meal-w800x600.jpg?h=MvOq0t5vAseWLn6fdsIGVg);
+  background-size: cover;
+}
+.child-o {
+  background: url(https://c.ekstatic.net/ecl/food/premium-economy-menu-w800x600.jpg?h=nUi11H3iz4bSSPJ0xdtGxQ);
+  background-size: cover;
+}
+.child-p {
+  background: url(https://c.ekstatic.net/ecl/food/economy-class-chocolate-dessert-w800x600.jpg?h=8IPeHQHGlgz6DFNMUYc9bQ);
+  background-size: cover;
+}
+.about-us {
+  background-color: #ffffff;
+}
+.about-all {
+  margin: auto;
+  width: 60%;
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.about-all img {
+  width: 100%;
+  border-radius: 50%;
+  justify-content: center;
+   transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.about-all img:hover {
+  transform: translateY(-2px);
+}
+
+.about-head {
+  text-align: center;
+}
+
+.about-head p {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(51, 51, 51);
+  margin-top: 20px;
+}
+
+.about-head h3 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: rgb(0, 0, 0);
+}
+.business p a {
+  color: rgb(51, 51, 51);
+}
+.business p {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+footer {
+  background-color: #333;
+}
+
+.footer-all {
+  margin: auto;
+  width: 85%;
+}
+
+.footer-one {
+  display: flex;
+  justify-content: space-between;
+}
+
+.access {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-one h3,
+.footer-two h3 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-one p a,
+.footer-two p a {
+  text-decoration: none;
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(169, 169, 169);
+  margin-top: 20px;
+}
+
+.footer-one p a:hover,
+.footer-two p a:hover {
+  text-decoration: underline;
+}
+
+.footer-one p{
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgb(169, 169, 169);
+  margin: 5px 0;
+}
+.footer-two p{
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 12px;
+color: rgb(255, 255, 255);
+}
+.footer-all hr {
+  background-color: #f0eeee;
+  margin: 30px 0;
+}
+.footer-one a {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(169, 169, 169);
+}
+.footer-form {
+  margin: 20px 0;
+  outline: none;
+  display: flex;
+  gap: 30px;
+}
+
+.footer-form input {
+  height: 35px;
+  width: 60%;
+}
+
+.footer-form button {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  background-color: #333;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.footer-form button:hover{
+  background-color: white;
+  color: #333;
+}
+
+.footer-img {
+  width: 100%;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.block {
+  display: block;
+  margin-top: 5px;
+}
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+.social-icon {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+.social-icon:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/* ===================== RESPONSIVE FIXES ===================== */
+
+/* For large tablets and small laptops (1024px and below) */
+@media (max-width: 1024px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav {
+    margin-left: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .textside {
+    width: 100%;
+    text-align: center;
+    padding: 100px 0 60px;
+  }
+
+  .imageside {
+    display: none; /* hides large side image on small laptop screens */
+  }
+
+  .hero {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .flight {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .info {
+    flex-wrap: wrap;
+  }
+
+  .dest-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-all {
+    width: 80%;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* For tablets (768px and below) */
+@media (max-width: 768px) {
+  .logo {
+    display: none; /
+  }
+
+  .header-text {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .textside h1 {
+    font-size: 40px;
+  }
+
+  .textside h2 {
+    font-size: 28px;
+  }
+
+  .textside h3 {
+    font-size: 20px;
+    margin-left: 0;
+  }
+
+  .textside button {
+    margin: 20px auto 0;
+    display: block;
+  }
+
+  .dest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-one {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-form {
+    flex-direction: column;
+  }
+
+  .copyright {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+/* For mobile phones (480px and below) */
+@media (max-width: 480px) {
+  .logo {
+    display: none !important; 
+  }
+
+  .navlinks {
+    padding: 10px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero {
+    width: 95%;
+  }
+
+  .textside {
+    width: 100%;
+    padding: 80px 0 60px;
+  }
+
+  .textside h1 {
+    font-size: 30px;
+  }
+
+  .textside h2 {
+    font-size: 24px;
+  }
+
+  .flight-form input {
+    width: 100%;
+  }
+
+  .flight-form button {
+    width: 100%;
+    margin: 20px 0 0 0;
+  }
+
+  .dest-head {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .fares {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-all {
+    width: 90%;
+    flex-direction: column;
+  }
+
+  .student h2 {
+    font-size: 28px;
+  }
+
+  .text-head h2 {
+    font-size: 32px;
+  }
+}
+
+
+
+

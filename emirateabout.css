@@ -1,0 +1,679 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.container{
+    background-color: #f6f6f6;
+    background-size: cover;
+
+}
+
+.logo{
+    background-color:#d41d28;
+    background-size: cover;
+    width: 40%;
+
+}
+.logo img{
+    width: 100%;
+align-content: center;
+padding: 5px 5px;
+}
+/* .logo-img{
+margin: auto;
+width: 85%;
+} */
+
+.head{
+    display: flex;
+    margin: auto;
+    width: 85%;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+ gap: 50px;
+ align-items: center;
+}
+
+.nav{
+    display: flex;
+        gap: 20px;
+}
+
+.nav li{
+    list-style: none;
+    font-family: HelveticaNeue-Medium, Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 14px;
+font-weight: 500;
+color: #333;
+
+}
+
+.head-btn button{
+    font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 13px;
+font-weight: 700;
+color: rgb(255, 255, 255);
+background-color: #d41d28;
+padding: 10px;
+border: none;
+border-radius: 5px;
+}
+
+.hero-section{
+    background-image: url(./emirateasset/aboutus.jpg);
+    background-size: cover;
+    height: 50vh;
+    padding: 60px;
+}
+
+.hero-all{
+    margin: auto;
+    width: 85%;
+    text-align: center;
+    margin-top: 260px;
+}
+
+.hero-all h2{
+    font-family: Emirates-Bold, sans-serif;
+font-size: 50px;
+font-weight: 600;
+color: rgb(255, 255, 255);
+}
+
+.about-us {
+  background-color: #ffffff;
+  border: 1px  solid #f3e8e8;
+  margin-top: 60px;
+}
+.about-all {
+  margin: auto;
+  width: 60%;
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.about-all img {
+  width: 100%;
+  border-radius: 50%;
+  justify-content: center;
+   transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.about-all img:hover {
+  transform: translateY(-2px);
+}
+
+.about-head {
+  text-align: center;
+  margin: auto;
+  width: 60%;
+  margin-top: 80px;
+}
+
+.about-head p {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(51, 51, 51);
+  padding-top: 40px;
+  width: 65%;
+  margin: auto;
+}
+
+.about-head h3 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: rgb(0, 0, 0);
+}
+.business p a {
+  color: rgb(51, 51, 51);
+}
+.business p {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.our-story{
+    background-image: url(./emirateasset/our-story-w1130x366.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 80vh;
+    width: 85%;
+    margin: auto;
+    border-radius: 10px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.story-text{
+    text-align: center;
+    background-color: #333;
+    opacity: 0.8;
+    background-size: cover;
+    height: 50vh;
+    padding-top: 30px;
+}
+
+.our-story h2{
+    padding-top: 40px;
+    font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 50px;
+font-weight: 600;
+color: rgb(255, 255, 255);
+}
+
+.our-story p{
+    padding: 20px;
+    font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 16px;
+color: rgb(255, 255, 255);
+}
+
+.our-story h4{
+    padding-top: 30px;
+    font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 400;
+color: white;
+}
+
+.story-btn{
+    text-align: center;
+    padding-top: 80px;
+}
+
+.story-btn button{
+    font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 14px;
+font-weight: 700;
+color: rgb(51, 51, 51);
+padding: 10px 25px;
+border: 1px solid #333;
+background-color: white;
+}
+
+.team-all{
+    display: flex;
+    margin: auto;
+    width: 85%;
+    align-items: center;
+}
+
+.img-side img{
+    width: 100%;
+         box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+.img-side{
+    width: 60%;
+}
+
+.text-side{
+    width: 40%;
+    background-color: white;
+    padding: 45px 20px;
+}
+.text-side h3 .center-text h3{
+    font-family: HelveticaNeue-Bold, Arial, "Lucida Grande", sans-serif;
+font-size: 16px;
+font-weight: 700;
+color: rgb(51, 51, 51);
+}
+
+.text-side p{
+    font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 100;
+color: rgb(51, 51, 51);
+padding-top: 30px;
+padding-bottom: 30px;
+width: 82%;
+}
+
+.text-side hr, .center-text hr{
+    width: 15%;
+    margin-top: 20px;
+    background-color: #d41d28;
+    height: 3px;
+    border: none;
+}
+
+.text-side a, .center-text a{
+    font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 400;
+color: rgb(51, 51, 51);
+}
+
+.img-side img:hover{
+  transform: translateY(-2px);
+}
+
+
+.media-all{
+    display: flex;
+    margin: auto;
+    width: 85%;
+    margin-top: 40px;
+    gap: 50px;
+
+}
+
+.center img{
+    width: 100%;
+       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.center img:hover{
+  transform: translateY(-2px);
+}
+
+.center-text{
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 45px 20px;
+    position: relative;
+    bottom: 40px;
+}
+
+.center-text p{
+    font-family: HelveticaNeue-Light, Helvetica, Arial, sans-serif;
+font-size: 14px;
+font-weight: 100;
+color: rgb(51, 51, 51);
+padding-top: 10px;
+padding-bottom: 10px;
+
+}
+
+
+footer {
+  background-color: #333;
+}
+
+.footer-all {
+  margin: auto;
+  width: 85%;
+}
+
+.footer-one {
+  display: flex;
+  justify-content: space-between;
+}
+
+.access {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-one h3,
+.footer-two h3 {
+  font-family: Emirates-Bold, Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-one p a,
+.footer-two p a {
+  text-decoration: none;
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(169, 169, 169);
+  margin-top: 20px;
+}
+
+.footer-one p a:hover,
+.footer-two p a:hover {
+  text-decoration: underline;
+}
+
+.footer-one p{
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+  color: rgb(169, 169, 169);
+  margin: 5px 0;
+}
+.footer-two p{
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+font-size: 12px;
+color: rgb(255, 255, 255);
+}
+.footer-all hr {
+  background-color: #f0eeee;
+  margin: 30px 0;
+}
+.footer-one a {
+  font-family: HelveticaNeue-Light, "Helvetica Neue Light", "Helvetica Neue",
+    Helvetica, Arial, "Lucida Grande", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  color: rgb(169, 169, 169);
+}
+.footer-form {
+  margin: 20px 0;
+  outline: none;
+  display: flex;
+  gap: 30px;
+}
+
+.footer-form input {
+  height: 35px;
+  width: 60%;
+}
+
+.footer-form button {
+  font-family: HelveticaNeue, "Helvetica Neue", Helvetica, Arial,
+    "Lucida Grande", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  background-color: #333;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.footer-form button:hover{
+  background-color: white;
+  color: #333;
+}
+
+.footer-img {
+  width: 100%;
+  margin-top: 40px;
+  gap: 20px;
+}
+
+.block {
+  display: block;
+  margin-top: 5px;
+}
+
+.copyright {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+.social-icon {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  text-decoration: none;
+}
+.social-icon:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+@media only screen and (max-width: 1024px) {
+    .logo {
+        width: 50%;
+    }
+    
+    .head {
+        width: 90%;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .hero-section {
+        height: 40vh;
+        padding: 40px;
+    }
+    
+    .hero-all {
+        width: 90%;
+        margin-top: 180px;
+    }
+    
+    .hero-all h2 {
+        font-size: 40px;
+    }
+    
+    .about-all {
+        width: 80%;
+        flex-direction: column;
+    }
+    
+    .about-head {
+        width: 80%;
+    }
+    
+    .about-head p {
+        width: 80%;
+    }
+    
+    .our-story {
+        width: 90%;
+        height: auto;
+    }
+    
+    .story-text {
+        height: auto;
+        padding-bottom: 30px;
+    }
+    
+    .team-all {
+        flex-direction: column;
+        width: 90%;
+    }
+    
+    .img-side, .text-side {
+        width: 100%;
+    }
+    
+    .text-side p {
+        width: 100%;
+    }
+    
+    .media-all {
+        flex-direction: column;
+        width: 90%;
+        gap: 30px;
+    }
+    
+    .center-text {
+        width: 90%;
+        bottom: 20px;
+    }
+    
+    .footer-all {
+        width: 90%;
+    }
+    
+    .footer-one {
+        flex-direction: column;
+    }
+    
+    .access {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .footer-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .footer-form input {
+        width: 100%;
+    }
+    
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .logo {
+        width: 60%;
+    }
+    
+    .hero-all {
+        margin-top: 120px;
+    }
+    
+    .hero-all h2 {
+        font-size: 32px;
+    }
+    
+    .about-head h3 {
+        font-size: 24px;
+    }
+    
+    .our-story h2 {
+        font-size: 32px;
+    }
+    
+    .our-story p {
+        font-size: 14px;
+    }
+    
+    .story-btn {
+        padding-top: 40px;
+    }
+    
+    .text-side, .center-text {
+        padding: 30px 15px;
+    }
+    
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .logo {
+        width: 70%;
+    }
+    
+    .hero-section {
+        height: 30vh;
+        padding: 20px;
+    }
+    
+    .hero-all {
+        margin-top: 80px;
+    }
+    
+    .hero-all h2 {
+        font-size: 24px;
+    }
+    
+    .about-head {
+        width: 90%;
+        margin-top: 40px;
+    }
+    
+    .about-head p {
+        width: 90%;
+        padding-top: 20px;
+    }
+    
+    .our-story {
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+    
+    .our-story h2 {
+        padding-top: 20px;
+        font-size: 24px;
+    }
+    
+    .our-story p {
+        padding: 10px;
+    }
+    
+    .story-btn {
+        padding-top: 20px;
+    }
+    
+    .footer-one h3, 
+    .footer-two h3 {
+        font-size: 16px;
+    }
+    
+    .footer-one p, 
+    .footer-one p a, 
+    .footer-two p a {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (max-width: 320px) {
+    .hero-all h2 {
+        font-size: 20px;
+    }
+    
+    .about-head h3 {
+        font-size: 20px;
+    }
+    
+    .our-story h2 {
+        font-size: 20px;
+    }
+    
+    .story-btn button {
+        padding: 8px 20px;
+        font-size: 12px;
+    }
+    
+    .text-side h3, 
+    .center-text h3 {
+        font-size: 14px;
+    }
+    
+    .text-side p, 
+    .center-text p {
+        font-size: 12px;
+    }
+}
+
