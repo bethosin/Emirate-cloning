@@ -915,7 +915,9 @@ color: rgb(255, 255, 255);
   .navlinks {
     padding: 10px;
   }
-
+.business-grid{
+  display: none !important;
+}
   .nav ul {
     flex-direction: column;
     gap: 20px;
